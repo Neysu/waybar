@@ -1,0 +1,58 @@
+* {
+	border: none;
+	font-size: 15px;
+	min-height: 10px;
+}
+
+window#waybar {
+  background: rgba(34, 36, 54, 0.6);
+}
+
+window#waybar.hidden {
+  opacity: 0.2;
+}
+
+#custom-fedora {
+	font-size: 20px;
+}
+#workspaces {
+	background: rgba(0, 0, 0, 0);
+	border-radius: 10px;
+	margin: 2px 2px;
+	padding: 0px 2px;
+}
+
+#workspaces button {
+  color: #B5E8E0;
+  background: transparent;
+  padding: 3px 3px;
+  transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.3s ease;
+}
+
+#window {
+	font-size: 16px;
+ 	padding: 3px 3px;
+	margin:	1px 5px;
+}
+
+#workspaces button.occupied {
+	color: #A6E3A1;
+}
+
+#workspaces button.active {
+	color: #89B4FA;
+}
+
+#clock {
+	color: #FFFFFF;
+	font-size: 16px;
+ 	padding: 3px 3px;
+	margin:	1px 5px;
+}
+#pulseaudio {
+	color: #FFFFFF;
+	font-size: 16px;
+ 	padding: 3px 3px;
+	margin:	1px 5px;
+}
+

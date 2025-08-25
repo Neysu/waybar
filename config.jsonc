@@ -1,0 +1,77 @@
+//fedora icons 
+//unsed workspace 
+//used workspace 󰪥
+//clock 
+
+//volume mute 󰝟
+//volume low 󰕿
+//volume medium 󰖀
+//volume high 󰕾
+
+
+{
+  "layer": "top",
+  "position": "top",
+  "autohide": false,
+  "height": 24,
+  "modules-left": [
+		"custom/fedora", 
+		"hyprland/workspaces",
+		"custom/separator",
+		"hyprland/window"
+	],
+  "modules-center": [
+		"clock"
+ 	],
+	"modules-right": [
+		"pulseaudio"
+	],
+
+	/*"custom/fedora": {
+		"format": "",
+	   	"rotate": 0,
+		"on-click": "/usr/local/bin/vicinae"
+	},*/
+
+	"hyprland/workspaces": {
+		"format": "{icon}",
+		"format-icons": {
+			"1": "",
+			"2": "",
+			"3": "",
+			"4": "",
+			"5": "",
+			"default": "",
+			"active": "󰪥"
+		},
+		"persistent-workspaces": {
+			"DP-2": [1,2,3,4,5]
+		}
+	},
+
+	"custom/separator" :{
+		"format": " |  "
+	},
+
+	"hyprland/window": {
+		"format": "{}",
+		"rewrite": {
+			"vim(.*)": "  vim",
+			"(.*)Doom Emacs": "  emacs"
+		},
+		"separate-outputs": true
+	},
+	
+	"clock": {
+		"format": "{:%H:%M}  "
+	},
+
+	"pulseaudio": {
+		"format": " {volume}  {icon}",
+		"format-muted": "󰝟",
+		"format-icons": {
+			"default": ["󰕿", "󰖀", "󰕾"]
+		}
+	}
+},
+
